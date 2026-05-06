@@ -1,0 +1,6 @@
+@SiwesPortal.Api_HostAddress = http://localhost:5086
+
+GET {{SiwesPortal.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
